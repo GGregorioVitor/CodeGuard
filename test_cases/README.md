@@ -1,12 +1,12 @@
 # Casos de teste e validador
 
-Este diretório contém as entradas usadas para testar o futuro scanner do CodeGuard. Cada caso `CGxxx` possui:
+Cada diretório `CGxxx` contém uma fixture para o futuro scanner:
 
 ```text
 CG001/
 ├── vulnerable.js   # código com a vulnerabilidade
 ├── secure.js       # variação sem a vulnerabilidade testada
-└── expected.json   # achado esperado para o código vulnerável
+└── expected.json   # achado esperado
 ```
 
 O `expected.json` segue este formato, sem campos adicionais:
@@ -21,81 +21,53 @@ O `expected.json` segue este formato, sem campos adicionais:
 
 ## O que o validador faz
 
-O script `validate_cases.py` verifica:
+O script `validate_cases.py` verifica somente a consistência dos casos:
 
-- a presença dos três arquivos obrigatórios em cada caso;
-- a numeração contínua dos diretórios, começando em `CG001`;
-- o formato dos nomes dos diretórios (`CG` seguido de três dígitos);
-- arquivos JavaScript vazios ou ilegíveis em UTF-8;
-- se `vulnerable.js` e `secure.js` são diferentes;
-- se o `expected.json` é um objeto JSON válido e contém somente `file`, `line` e `description`;
-- se `file` é exatamente `vulnerable.js`;
-- se `description` é uma string não vazia;
-- se `line` é um inteiro positivo, existe no arquivo e não aponta para uma linha vazia;
-- a sintaxe dos dois arquivos JavaScript de cada caso.
+- existência dos três arquivos obrigatórios;
+- numeração contínua dos diretórios a partir de `CG001`;
+- arquivos JavaScript preenchidos e legíveis em UTF-8;
+- diferença entre `vulnerable.js` e `secure.js`;
+- `expected.json` válido e contendo somente `file`, `line` e `description`;
+- `file` igual a `vulnerable.js`;
+- descrição não vazia;
+- linha inteira, positiva, existente e não vazia.
 
-**O validador não executa os exemplos e não testa o scanner.** Ele apenas garante que as fixtures estejam consistentes para a automação futura.
+**Ele não executa os exemplos, não analisa a sintaxe JavaScript e não testa o scanner.**
 
 ## Requisitos
 
-- Python 3;
-- Node.js disponível no `PATH` para a verificação de sintaxe JavaScript.
-
-Não há dependências Python externas. O Node é chamado com `--check`, que somente analisa a sintaxe: imports, chamadas de banco, comandos de shell e demais instruções dos exemplos **não são executados**.
+Apenas Python 3, sem dependências externas.
 
 ## Como usar
 
-Na raiz do repositório, execute:
+Na raiz do repositório:
 
 ```bash
 python3 test_cases/validate_cases.py
 ```
 
-O caminho dos casos é calculado a partir da localização do script, portanto ele também pode ser chamado de outro diretório.
+O script também pode ser chamado de outro diretório, pois localiza os casos a partir do próprio caminho.
 
-Exemplo de saída para uma validação bem-sucedida:
+Exemplo de sucesso:
 
 ```text
 [OK] CG001
 [OK] CG002
 ...
-Sucesso: 21 casos e 42 arquivos JavaScript validados.
+Sucesso: 21 casos validados.
 ```
 
-Se houver problemas, o script lista todos os erros encontrados e termina com código de saída `1`. Em caso de sucesso, o código de saída é `0`, permitindo seu uso em automação e CI.
-
-### Sem verificar a sintaxe JavaScript
-
-Caso o Node não esteja instalado, é possível validar apenas a estrutura e os metadados:
-
-```bash
-python3 test_cases/validate_cases.py --skip-syntax
-```
-
-Nesse modo, a saída informa explicitamente que a verificação de sintaxe foi ignorada.
-
-### Ajuda do comando
-
-```bash
-python3 test_cases/validate_cases.py --help
-```
+O script para no primeiro erro, imprime a causa e retorna código `1`. Quando todos os casos são válidos, retorna código `0`, permitindo seu uso em automação e CI.
 
 ## Como adicionar um caso
 
 1. Crie o próximo diretório numérico, como `CG022`.
 2. Adicione `vulnerable.js`, `secure.js` e `expected.json`.
-3. Confira se a linha registrada no JSON aponta para o trecho vulnerável.
-4. Execute o validador.
+3. Confira se a linha registrada aponta para o trecho vulnerável.
+4. Execute `python3 test_cases/validate_cases.py`.
 
-Não execute os arquivos vulneráveis para testar o validador ou o scanner. Eles devem ser tratados somente como texto.
+Não execute os arquivos vulneráveis: eles devem ser tratados somente como texto.
 
 ## Limitações
 
-Uma saída bem-sucedida significa que os casos estão estruturalmente válidos e possuem sintaxe JavaScript válida. Ela **não comprova** que:
-
-- o scanner detecta as vulnerabilidades;
-- as linhas escolhidas correspondem às regras que o scanner implementará;
-- os arquivos `secure.js` estão livres de qualquer outra vulnerabilidade;
-- as regras não produzirão falsos positivos ou falsos negativos.
-
-Essas verificações dependerão do contrato e da implementação do scanner, que serão definidos pela equipe posteriormente.
+Uma validação bem-sucedida não comprova que o scanner detectará as vulnerabilidades, que as linhas serão compatíveis com suas regras ou que os arquivos `secure.js` estão livres de outras vulnerabilidades. O contrato do scanner será definido pela equipe posteriormente.
