@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 9,
+  "description": "O nome fornecido pelo usuário compõe o caminho lido sem validação de contenção, permitindo que sequências de diretório ou caminhos absolutos acessem arquivos fora da pasta prevista."
+}

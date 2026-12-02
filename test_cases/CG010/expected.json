@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 7,
+  "description": "O cookie de sessão é criado sem HttpOnly, Secure e SameSite, facilitando seu roubo por scripts, sua transmissão sem HTTPS e seu envio em requisições cross-site."
+}

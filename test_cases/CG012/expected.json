@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 6,
+  "description": "O servidor busca uma URL totalmente controlada pelo usuário, permitindo acessar serviços internos, localhost ou endpoints de metadados por SSRF."
+}

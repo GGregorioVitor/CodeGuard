@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 11,
+  "description": "Todo o corpo da requisição é atribuído ao registro sem uma lista de campos editáveis, permitindo que o cliente altere propriedades sensíveis como papel ou permissões."
+}

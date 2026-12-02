@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 10,
+  "description": "O identificador da URL determina qual perfil será alterado sem verificar se ele pertence ao usuário autenticado, permitindo a modificação de contas de terceiros."
+}

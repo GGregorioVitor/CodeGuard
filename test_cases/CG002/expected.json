@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 5,
+  "description": "O eval executa como código um valor controlado pelo usuário, permitindo injeção de JavaScript no processo do servidor."
+}

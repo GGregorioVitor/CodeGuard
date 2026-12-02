@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 5,
+  "description": "A expressão regular possui quantificadores aninhados e sobrepostos, podendo causar backtracking catastrófico e bloquear o event loop com uma entrada especialmente construída."
+}

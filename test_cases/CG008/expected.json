@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 7,
+  "description": "A Server Action executa uma exclusão privilegiada sem autenticar o chamador nem verificar sua permissão, podendo ser invocada diretamente por um cliente."
+}

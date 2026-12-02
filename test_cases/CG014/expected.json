@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 5,
+  "description": "O destino do redirecionamento é controlado pelo usuário sem validação, permitindo conduzir vítimas de um link confiável para um site externo malicioso."
+}

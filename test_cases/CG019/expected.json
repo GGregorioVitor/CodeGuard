@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 6,
+  "description": "O valor recebido pode ser um objeto com operadores como $ne em vez de uma string, alterando a consulta do MongoDB e permitindo NoSQL Injection."
+}

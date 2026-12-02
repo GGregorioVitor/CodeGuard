@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 6,
+  "description": "Decodificar o JWT sem verificar sua assinatura permite que um atacante altere as claims e forje a identidade ou os privilégios aceitos pela aplicação."
+}

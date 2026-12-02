@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 9,
+  "description": "A entrada do usuário é interpolada em um comando de shell, permitindo que metacaracteres alterem o comando ou executem comandos adicionais."
+}

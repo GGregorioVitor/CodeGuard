@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 6,
+  "description": "O valor fornecido pelo usuário é inserido no HTML sem escape ou sanitização, permitindo a injeção de markup e scripts no navegador."
+}

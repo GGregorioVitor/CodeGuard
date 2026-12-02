@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 4,
+  "description": "MD5 é rápido e inadequado para proteger senhas, facilitando ataques de força bruta e quebra por tabelas pré-calculadas."
+}

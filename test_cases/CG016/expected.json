@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 7,
+  "description": "A mesclagem recursiva usa chaves controladas pelo cliente sem bloquear __proto__, prototype ou constructor, permitindo poluir protótipos e alterar propriedades herdadas por outros objetos."
+}

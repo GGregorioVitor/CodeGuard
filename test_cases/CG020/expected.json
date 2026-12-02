@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 8,
+  "description": "Qualquer Origin recebido é refletido com suporte a credenciais, permitindo que um site arbitrário leia respostas autenticadas no navegador da vítima."
+}

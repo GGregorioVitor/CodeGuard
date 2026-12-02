@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 9,
+  "description": "O stack trace é devolvido ao cliente e pode revelar caminhos, dependências e detalhes internos que auxiliam outros ataques."
+}

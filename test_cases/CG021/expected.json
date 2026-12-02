@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 8,
+  "description": "Math.random não é um gerador criptograficamente seguro; tokens previsíveis de redefinição de senha podem ser descobertos e usados para tomar contas."
+}

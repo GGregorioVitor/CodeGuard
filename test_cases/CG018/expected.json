@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 9,
+  "description": "Qualquer conteúdo é salvo em um diretório público com o nome fornecido pelo cliente, sem validação de tipo, tamanho ou caminho, permitindo conteúdo ativo, sobrescrita e consumo excessivo de recursos."
+}

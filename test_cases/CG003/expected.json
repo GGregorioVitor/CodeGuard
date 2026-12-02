@@ -1,0 +1,5 @@
+{
+  "file": "vulnerable.js",
+  "line": 7,
+  "description": "A entrada do usuário é interpolada diretamente na consulta SQL, permitindo alterar a lógica do comando executado no banco."
+}
