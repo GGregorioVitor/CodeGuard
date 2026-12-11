@@ -1,0 +1,12 @@
+{
+  "name": "codeguard-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scanner local de JavaScript para revisão antes do commit.",
+  "bin": { "codeguard": "./src/codeguard.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@babel/parser": "7.29.19",
+    "@babel/traverse": "7.29.18"
+  }
+}
