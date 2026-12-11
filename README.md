@@ -4,6 +4,12 @@ Scanner local de JavaScript para revisar o que vai entrar em um commit. O CodeGu
 
 O projeto faz parte da trilha 2 da disciplina ICC330. As regras ligam a revisão de código seguro a problemas de aplicações web, como a montagem de consultas SQL e a exposição de detalhes internos em respostas HTTP.
 
+**Membros:**
+- André Kaled Duarte Coutinho Andrade
+- Gabriel Gregório dos Santos Vitor
+- Lucas Melo dos Santos
+- Matheus Henrique Oliveira Garcia
+
 ## Instalação e primeiro uso
 
 Na pasta do CodeGuard, use Node.js 20 ou posterior e npm para instalar as dependências e revisar o primeiro exemplo.
