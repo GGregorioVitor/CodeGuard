@@ -92,4 +92,4 @@ Consulta original da equipe em **02/12/2026**.
 | CG020 | Configuração insegura de CORS | [OWASP — CORS Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/CORS_Security_Cheat_Sheet.html); [PortSwigger — Cross-origin resource sharing (CORS)](https://portswigger.net/web-security/cors) |
 | CG021 | Geração insegura de tokens | [OWASP — Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html); [OWASP — Node.js Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html) |
 
-A equipe criou **CG001 a CG006** antes desse levantamento, a partir de uma questão de prova do Feitosa. As referências usadas na implementação das cinco regras constam na seção de regras de revisão.
+A equipe criou **CG001 a CG006** antes desse levantamento
